@@ -1,9 +1,9 @@
 class HerdrCaair < Formula
   desc "Agent multiplexer that lives in your terminal (CAAIR fork with desktop regions)"
   homepage "https://github.com/CenterForAgenticAI/herdr"
-  url "https://github.com/CenterForAgenticAI/herdr/archive/refs/tags/v0.9.5-caair.5.tar.gz"
-  version "0.9.5-caair.5"
-  sha256 "50846ce56d1a7a3afe6c8469c622dc5cd7721bfe98e5460838692cbacec26eb8"
+  url "https://github.com/CenterForAgenticAI/herdr/archive/refs/tags/v0.9.5-caair.6.tar.gz"
+  version "0.9.5-caair.6"
+  sha256 "57ffaa169130d1c0164f2de66925637321383aa2fe098d3262ec7b1e009b677c"
   license "Apache-2.0"
   head "https://github.com/CenterForAgenticAI/herdr.git", branch: "caair"
 
